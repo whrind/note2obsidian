@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env_tools/
+
+# N2O scratch space (always outside the vault)
+_work/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
